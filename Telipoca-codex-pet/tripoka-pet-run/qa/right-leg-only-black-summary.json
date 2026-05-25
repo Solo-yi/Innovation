@@ -1,0 +1,98 @@
+{
+  "updated_at": "2026-05-25T15:01:02",
+  "change": "Restored viewer-left/left-side leg to original white and recolored only viewer-right/right-side stocking black, based on the user screenshot correction.",
+  "source_backup": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black",
+  "current_backup": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-left-leg-restore",
+  "summary": {
+    "idle": {
+      "rect": [
+        100,
+        124,
+        168,
+        186
+      ],
+      "changed_pixels": 1237,
+      "frames": 6
+    },
+    "waving": {
+      "rect": [
+        102,
+        124,
+        168,
+        186
+      ],
+      "changed_pixels": 846,
+      "frames": 4
+    },
+    "failed": {
+      "rect": [
+        101,
+        126,
+        168,
+        186
+      ],
+      "changed_pixels": 2053,
+      "frames": 8
+    },
+    "waiting": {
+      "rect": [
+        108,
+        132,
+        172,
+        187
+      ],
+      "changed_pixels": 1199,
+      "frames": 6
+    },
+    "running": {
+      "rect": [
+        101,
+        126,
+        176,
+        186
+      ],
+      "changed_pixels": 1445,
+      "frames": 6
+    },
+    "review": {
+      "rect": [
+        108,
+        132,
+        172,
+        187
+      ],
+      "changed_pixels": 1124,
+      "frames": 6
+    },
+    "jumping": {
+      "rect": [
+        70,
+        105,
+        176,
+        188
+      ],
+      "changed_pixels": 1048,
+      "frames": 5
+    },
+    "running-right": {
+      "rect": [
+        120,
+        146,
+        166,
+        190
+      ],
+      "changed_pixels": 2028,
+      "frames": 8
+    },
+    "running-left": {
+      "rect": [
+        100,
+        130,
+        166,
+        190
+      ],
+      "changed_pixels": 1325,
+      "frames": 8
+    }
+  }
+}

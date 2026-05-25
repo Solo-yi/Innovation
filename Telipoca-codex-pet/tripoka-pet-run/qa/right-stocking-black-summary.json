@@ -1,0 +1,97 @@
+{
+  "updated_at": "2026-05-25T14:50:55",
+  "change": "Changed character right stocking (viewer-left in frontal reference) to black using narrow lower-leg masks only.",
+  "backup": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black",
+  "summary": {
+    "idle": {
+      "rect": [
+        76,
+        100,
+        168,
+        186
+      ],
+      "changed_pixels": 1211,
+      "frames": 6
+    },
+    "waving": {
+      "rect": [
+        80,
+        103,
+        168,
+        186
+      ],
+      "changed_pixels": 828,
+      "frames": 4
+    },
+    "failed": {
+      "rect": [
+        76,
+        101,
+        168,
+        186
+      ],
+      "changed_pixels": 2081,
+      "frames": 8
+    },
+    "waiting": {
+      "rect": [
+        88,
+        110,
+        172,
+        187
+      ],
+      "changed_pixels": 1054,
+      "frames": 6
+    },
+    "running": {
+      "rect": [
+        76,
+        101,
+        176,
+        186
+      ],
+      "changed_pixels": 1390,
+      "frames": 6
+    },
+    "review": {
+      "rect": [
+        85,
+        108,
+        172,
+        187
+      ],
+      "changed_pixels": 1119,
+      "frames": 6
+    },
+    "jumping": {
+      "rect": [
+        42,
+        92,
+        178,
+        187
+      ],
+      "changed_pixels": 1346,
+      "frames": 5
+    },
+    "running-right": {
+      "rect": [
+        103,
+        146,
+        166,
+        190
+      ],
+      "changed_pixels": 3279,
+      "frames": 8
+    },
+    "running-left": {
+      "rect": [
+        34,
+        78,
+        166,
+        190
+      ],
+      "changed_pixels": 2640,
+      "frames": 8
+    }
+  }
+}

@@ -1,0 +1,1588 @@
+{
+  "pet_id": "tripoka",
+  "updated_at": "2026-05-25T15:19:05",
+  "change": "Removed green-screen residue from pet frame edges while preserving the reset no-stocking-edit appearance and simplified idle.",
+  "validation": {
+    "ok": true,
+    "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\final\\spritesheet.webp",
+    "format": "WEBP",
+    "mode": "RGBA",
+    "width": 1536,
+    "height": 1872,
+    "transparent_rgb_residue_pixels": 0,
+    "errors": [],
+    "warnings": [],
+    "cells": [
+      {
+        "state": "idle",
+        "row": 0,
+        "column": 0,
+        "used": true,
+        "nontransparent_pixels": 14113
+      },
+      {
+        "state": "idle",
+        "row": 0,
+        "column": 1,
+        "used": true,
+        "nontransparent_pixels": 14113
+      },
+      {
+        "state": "idle",
+        "row": 0,
+        "column": 2,
+        "used": true,
+        "nontransparent_pixels": 14174
+      },
+      {
+        "state": "idle",
+        "row": 0,
+        "column": 3,
+        "used": true,
+        "nontransparent_pixels": 14113
+      },
+      {
+        "state": "idle",
+        "row": 0,
+        "column": 4,
+        "used": true,
+        "nontransparent_pixels": 14113
+      },
+      {
+        "state": "idle",
+        "row": 0,
+        "column": 5,
+        "used": true,
+        "nontransparent_pixels": 14270
+      },
+      {
+        "state": "idle",
+        "row": 0,
+        "column": 6,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "idle",
+        "row": 0,
+        "column": 7,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "running-right",
+        "row": 1,
+        "column": 0,
+        "used": true,
+        "nontransparent_pixels": 14552
+      },
+      {
+        "state": "running-right",
+        "row": 1,
+        "column": 1,
+        "used": true,
+        "nontransparent_pixels": 14764
+      },
+      {
+        "state": "running-right",
+        "row": 1,
+        "column": 2,
+        "used": true,
+        "nontransparent_pixels": 15021
+      },
+      {
+        "state": "running-right",
+        "row": 1,
+        "column": 3,
+        "used": true,
+        "nontransparent_pixels": 13917
+      },
+      {
+        "state": "running-right",
+        "row": 1,
+        "column": 4,
+        "used": true,
+        "nontransparent_pixels": 14184
+      },
+      {
+        "state": "running-right",
+        "row": 1,
+        "column": 5,
+        "used": true,
+        "nontransparent_pixels": 14064
+      },
+      {
+        "state": "running-right",
+        "row": 1,
+        "column": 6,
+        "used": true,
+        "nontransparent_pixels": 14342
+      },
+      {
+        "state": "running-right",
+        "row": 1,
+        "column": 7,
+        "used": true,
+        "nontransparent_pixels": 14411
+      },
+      {
+        "state": "running-left",
+        "row": 2,
+        "column": 0,
+        "used": true,
+        "nontransparent_pixels": 14448
+      },
+      {
+        "state": "running-left",
+        "row": 2,
+        "column": 1,
+        "used": true,
+        "nontransparent_pixels": 14441
+      },
+      {
+        "state": "running-left",
+        "row": 2,
+        "column": 2,
+        "used": true,
+        "nontransparent_pixels": 15015
+      },
+      {
+        "state": "running-left",
+        "row": 2,
+        "column": 3,
+        "used": true,
+        "nontransparent_pixels": 14192
+      },
+      {
+        "state": "running-left",
+        "row": 2,
+        "column": 4,
+        "used": true,
+        "nontransparent_pixels": 14277
+      },
+      {
+        "state": "running-left",
+        "row": 2,
+        "column": 5,
+        "used": true,
+        "nontransparent_pixels": 14127
+      },
+      {
+        "state": "running-left",
+        "row": 2,
+        "column": 6,
+        "used": true,
+        "nontransparent_pixels": 14342
+      },
+      {
+        "state": "running-left",
+        "row": 2,
+        "column": 7,
+        "used": true,
+        "nontransparent_pixels": 14297
+      },
+      {
+        "state": "waving",
+        "row": 3,
+        "column": 0,
+        "used": true,
+        "nontransparent_pixels": 14538
+      },
+      {
+        "state": "waving",
+        "row": 3,
+        "column": 1,
+        "used": true,
+        "nontransparent_pixels": 14444
+      },
+      {
+        "state": "waving",
+        "row": 3,
+        "column": 2,
+        "used": true,
+        "nontransparent_pixels": 14485
+      },
+      {
+        "state": "waving",
+        "row": 3,
+        "column": 3,
+        "used": true,
+        "nontransparent_pixels": 14630
+      },
+      {
+        "state": "waving",
+        "row": 3,
+        "column": 4,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "waving",
+        "row": 3,
+        "column": 5,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "waving",
+        "row": 3,
+        "column": 6,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "waving",
+        "row": 3,
+        "column": 7,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "jumping",
+        "row": 4,
+        "column": 0,
+        "used": true,
+        "nontransparent_pixels": 20001
+      },
+      {
+        "state": "jumping",
+        "row": 4,
+        "column": 1,
+        "used": true,
+        "nontransparent_pixels": 17982
+      },
+      {
+        "state": "jumping",
+        "row": 4,
+        "column": 2,
+        "used": true,
+        "nontransparent_pixels": 18897
+      },
+      {
+        "state": "jumping",
+        "row": 4,
+        "column": 3,
+        "used": true,
+        "nontransparent_pixels": 17803
+      },
+      {
+        "state": "jumping",
+        "row": 4,
+        "column": 4,
+        "used": true,
+        "nontransparent_pixels": 18059
+      },
+      {
+        "state": "jumping",
+        "row": 4,
+        "column": 5,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "jumping",
+        "row": 4,
+        "column": 6,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "jumping",
+        "row": 4,
+        "column": 7,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "failed",
+        "row": 5,
+        "column": 0,
+        "used": true,
+        "nontransparent_pixels": 14220
+      },
+      {
+        "state": "failed",
+        "row": 5,
+        "column": 1,
+        "used": true,
+        "nontransparent_pixels": 14083
+      },
+      {
+        "state": "failed",
+        "row": 5,
+        "column": 2,
+        "used": true,
+        "nontransparent_pixels": 15231
+      },
+      {
+        "state": "failed",
+        "row": 5,
+        "column": 3,
+        "used": true,
+        "nontransparent_pixels": 21574
+      },
+      {
+        "state": "failed",
+        "row": 5,
+        "column": 4,
+        "used": true,
+        "nontransparent_pixels": 14898
+      },
+      {
+        "state": "failed",
+        "row": 5,
+        "column": 5,
+        "used": true,
+        "nontransparent_pixels": 14547
+      },
+      {
+        "state": "failed",
+        "row": 5,
+        "column": 6,
+        "used": true,
+        "nontransparent_pixels": 14659
+      },
+      {
+        "state": "failed",
+        "row": 5,
+        "column": 7,
+        "used": true,
+        "nontransparent_pixels": 14803
+      },
+      {
+        "state": "waiting",
+        "row": 6,
+        "column": 0,
+        "used": true,
+        "nontransparent_pixels": 15283
+      },
+      {
+        "state": "waiting",
+        "row": 6,
+        "column": 1,
+        "used": true,
+        "nontransparent_pixels": 15109
+      },
+      {
+        "state": "waiting",
+        "row": 6,
+        "column": 2,
+        "used": true,
+        "nontransparent_pixels": 14927
+      },
+      {
+        "state": "waiting",
+        "row": 6,
+        "column": 3,
+        "used": true,
+        "nontransparent_pixels": 14870
+      },
+      {
+        "state": "waiting",
+        "row": 6,
+        "column": 4,
+        "used": true,
+        "nontransparent_pixels": 15088
+      },
+      {
+        "state": "waiting",
+        "row": 6,
+        "column": 5,
+        "used": true,
+        "nontransparent_pixels": 14871
+      },
+      {
+        "state": "waiting",
+        "row": 6,
+        "column": 6,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "waiting",
+        "row": 6,
+        "column": 7,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "running",
+        "row": 7,
+        "column": 0,
+        "used": true,
+        "nontransparent_pixels": 18479
+      },
+      {
+        "state": "running",
+        "row": 7,
+        "column": 1,
+        "used": true,
+        "nontransparent_pixels": 19649
+      },
+      {
+        "state": "running",
+        "row": 7,
+        "column": 2,
+        "used": true,
+        "nontransparent_pixels": 18957
+      },
+      {
+        "state": "running",
+        "row": 7,
+        "column": 3,
+        "used": true,
+        "nontransparent_pixels": 19780
+      },
+      {
+        "state": "running",
+        "row": 7,
+        "column": 4,
+        "used": true,
+        "nontransparent_pixels": 19533
+      },
+      {
+        "state": "running",
+        "row": 7,
+        "column": 5,
+        "used": true,
+        "nontransparent_pixels": 19572
+      },
+      {
+        "state": "running",
+        "row": 7,
+        "column": 6,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "running",
+        "row": 7,
+        "column": 7,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "review",
+        "row": 8,
+        "column": 0,
+        "used": true,
+        "nontransparent_pixels": 15402
+      },
+      {
+        "state": "review",
+        "row": 8,
+        "column": 1,
+        "used": true,
+        "nontransparent_pixels": 15042
+      },
+      {
+        "state": "review",
+        "row": 8,
+        "column": 2,
+        "used": true,
+        "nontransparent_pixels": 15191
+      },
+      {
+        "state": "review",
+        "row": 8,
+        "column": 3,
+        "used": true,
+        "nontransparent_pixels": 15128
+      },
+      {
+        "state": "review",
+        "row": 8,
+        "column": 4,
+        "used": true,
+        "nontransparent_pixels": 15104
+      },
+      {
+        "state": "review",
+        "row": 8,
+        "column": 5,
+        "used": true,
+        "nontransparent_pixels": 15237
+      },
+      {
+        "state": "review",
+        "row": 8,
+        "column": 6,
+        "used": false,
+        "nontransparent_pixels": 0
+      },
+      {
+        "state": "review",
+        "row": 8,
+        "column": 7,
+        "used": false,
+        "nontransparent_pixels": 0
+      }
+    ]
+  },
+  "frame_review": {
+    "ok": true,
+    "frames_root": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames",
+    "errors": [],
+    "warnings": [],
+    "rows": [
+      {
+        "state": "idle",
+        "expected_frames": 6,
+        "actual_frames": 6,
+        "extraction_method": "components",
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "frames": [
+          {
+            "index": 0,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\idle\\00.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14113,
+            "bbox": [
+              33,
+              5,
+              159,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 1,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\idle\\01.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14113,
+            "bbox": [
+              33,
+              5,
+              159,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 2,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\idle\\02.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14174,
+            "bbox": [
+              32,
+              5,
+              159,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 3,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\idle\\03.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14113,
+            "bbox": [
+              33,
+              5,
+              159,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 4,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\idle\\04.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14113,
+            "bbox": [
+              33,
+              5,
+              159,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 5,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\idle\\05.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14270,
+            "bbox": [
+              32,
+              5,
+              160,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          }
+        ]
+      },
+      {
+        "state": "running-right",
+        "expected_frames": 8,
+        "actual_frames": 8,
+        "extraction_method": "components",
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "frames": [
+          {
+            "index": 0,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-right\\00.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14552,
+            "bbox": [
+              23,
+              5,
+              169,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 1,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-right\\01.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14764,
+            "bbox": [
+              22,
+              5,
+              170,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 2,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-right\\02.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15021,
+            "bbox": [
+              25,
+              5,
+              166,
+              202
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 3,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-right\\03.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 13917,
+            "bbox": [
+              26,
+              5,
+              166,
+              202
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 4,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-right\\04.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14184,
+            "bbox": [
+              28,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 5,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-right\\05.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14064,
+            "bbox": [
+              26,
+              6,
+              165,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 6,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-right\\06.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14342,
+            "bbox": [
+              27,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 7,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-right\\07.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14411,
+            "bbox": [
+              27,
+              5,
+              165,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          }
+        ]
+      },
+      {
+        "state": "running-left",
+        "expected_frames": 8,
+        "actual_frames": 8,
+        "extraction_method": "components",
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "frames": [
+          {
+            "index": 0,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-left\\00.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14448,
+            "bbox": [
+              25,
+              5,
+              166,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 1,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-left\\01.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14441,
+            "bbox": [
+              26,
+              5,
+              165,
+              202
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 2,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-left\\02.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15015,
+            "bbox": [
+              25,
+              5,
+              166,
+              202
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 3,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-left\\03.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14192,
+            "bbox": [
+              23,
+              5,
+              169,
+              202
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 4,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-left\\04.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14277,
+            "bbox": [
+              23,
+              5,
+              168,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 5,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-left\\05.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14127,
+            "bbox": [
+              13,
+              6,
+              177,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 6,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-left\\06.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14342,
+            "bbox": [
+              27,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 7,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running-left\\07.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14297,
+            "bbox": [
+              30,
+              5,
+              162,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          }
+        ]
+      },
+      {
+        "state": "waving",
+        "expected_frames": 4,
+        "actual_frames": 4,
+        "extraction_method": "components",
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "frames": [
+          {
+            "index": 0,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waving\\00.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14538,
+            "bbox": [
+              29,
+              5,
+              162,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 1,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waving\\01.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14444,
+            "bbox": [
+              26,
+              5,
+              165,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 2,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waving\\02.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14485,
+            "bbox": [
+              27,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 3,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waving\\03.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14630,
+            "bbox": [
+              27,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          }
+        ]
+      },
+      {
+        "state": "jumping",
+        "expected_frames": 5,
+        "actual_frames": 5,
+        "extraction_method": "components",
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "frames": [
+          {
+            "index": 0,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\jumping\\00.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 20001,
+            "bbox": [
+              7,
+              5,
+              185,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 1,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\jumping\\01.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 17982,
+            "bbox": [
+              15,
+              6,
+              176,
+              202
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 2,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\jumping\\02.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 18897,
+            "bbox": [
+              6,
+              5,
+              186,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 3,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\jumping\\03.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 17803,
+            "bbox": [
+              11,
+              5,
+              181,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 4,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\jumping\\04.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 18059,
+            "bbox": [
+              13,
+              5,
+              178,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          }
+        ]
+      },
+      {
+        "state": "failed",
+        "expected_frames": 8,
+        "actual_frames": 8,
+        "extraction_method": "components",
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "frames": [
+          {
+            "index": 0,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\failed\\00.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14220,
+            "bbox": [
+              32,
+              5,
+              160,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 1,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\failed\\01.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14083,
+            "bbox": [
+              32,
+              5,
+              159,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 2,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\failed\\02.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15231,
+            "bbox": [
+              29,
+              5,
+              163,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 3,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\failed\\03.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 21574,
+            "bbox": [
+              11,
+              5,
+              180,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 4,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\failed\\04.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14898,
+            "bbox": [
+              35,
+              5,
+              156,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 5,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\failed\\05.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14547,
+            "bbox": [
+              30,
+              5,
+              162,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 6,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\failed\\06.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14659,
+            "bbox": [
+              31,
+              5,
+              161,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 7,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\failed\\07.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14803,
+            "bbox": [
+              31,
+              5,
+              160,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          }
+        ]
+      },
+      {
+        "state": "waiting",
+        "expected_frames": 6,
+        "actual_frames": 6,
+        "extraction_method": "components",
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "frames": [
+          {
+            "index": 0,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waiting\\00.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15283,
+            "bbox": [
+              26,
+              5,
+              165,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 1,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waiting\\01.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15109,
+            "bbox": [
+              26,
+              5,
+              165,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 2,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waiting\\02.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14927,
+            "bbox": [
+              28,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 3,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waiting\\03.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14870,
+            "bbox": [
+              28,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 4,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waiting\\04.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15088,
+            "bbox": [
+              28,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 5,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\waiting\\05.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 14871,
+            "bbox": [
+              28,
+              5,
+              163,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          }
+        ]
+      },
+      {
+        "state": "running",
+        "expected_frames": 6,
+        "actual_frames": 6,
+        "extraction_method": "components",
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "frames": [
+          {
+            "index": 0,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running\\00.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 18479,
+            "bbox": [
+              18,
+              5,
+              174,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 1,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running\\01.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 19649,
+            "bbox": [
+              12,
+              5,
+              179,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 2,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running\\02.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 18957,
+            "bbox": [
+              16,
+              5,
+              175,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 3,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running\\03.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 19780,
+            "bbox": [
+              12,
+              5,
+              179,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 4,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running\\04.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 19533,
+            "bbox": [
+              13,
+              5,
+              177,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 5,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\running\\05.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 19572,
+            "bbox": [
+              13,
+              5,
+              179,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          }
+        ]
+      },
+      {
+        "state": "review",
+        "expected_frames": 6,
+        "actual_frames": 6,
+        "extraction_method": "components",
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "frames": [
+          {
+            "index": 0,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\review\\00.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15402,
+            "bbox": [
+              26,
+              5,
+              165,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 1,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\review\\01.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15042,
+            "bbox": [
+              26,
+              5,
+              166,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 2,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\review\\02.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15191,
+            "bbox": [
+              28,
+              5,
+              163,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 3,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\review\\03.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15128,
+            "bbox": [
+              26,
+              5,
+              166,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 4,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\review\\04.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15104,
+            "bbox": [
+              27,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          },
+          {
+            "index": 5,
+            "file": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\frames\\review\\05.png",
+            "width": 192,
+            "height": 208,
+            "nontransparent_pixels": 15237,
+            "bbox": [
+              28,
+              5,
+              164,
+              203
+            ],
+            "edge_pixels": 0,
+            "chroma_adjacent_pixels": 0
+          }
+        ]
+      }
+    ]
+  },
+  "green_residue_cleanup": [
+    {
+      "updated_at": "2026-05-25T15:14:12",
+      "change": "Removed green-screen residue pixels from every frame by making green-dominant pixels transparent; no character recolor intended.",
+      "backup": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-green-residue-cleanup",
+      "summary": {
+        "idle": {
+          "frames": 6,
+          "green_pixels_removed": 6703
+        },
+        "running-right": {
+          "frames": 8,
+          "green_pixels_removed": 14835
+        },
+        "running-left": {
+          "frames": 8,
+          "green_pixels_removed": 14802
+        },
+        "waving": {
+          "frames": 4,
+          "green_pixels_removed": 4328
+        },
+        "jumping": {
+          "frames": 5,
+          "green_pixels_removed": 8783
+        },
+        "failed": {
+          "frames": 8,
+          "green_pixels_removed": 12121
+        },
+        "waiting": {
+          "frames": 6,
+          "green_pixels_removed": 8371
+        },
+        "running": {
+          "frames": 6,
+          "green_pixels_removed": 10161
+        },
+        "review": {
+          "frames": 6,
+          "green_pixels_removed": 8226
+        }
+      }
+    },
+    {
+      "updated_at": "2026-05-25T15:15:35",
+      "change": "Second pass: removed bright/semitransparent green spill and neutralized dark green-tinted edge pixels to gray.",
+      "backup": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-green-residue-cleanup-pass2",
+      "summary": {
+        "idle": {
+          "frames": 6,
+          "green_pixels_removed": 412,
+          "green_pixels_neutralized": 1922
+        },
+        "running-right": {
+          "frames": 8,
+          "green_pixels_removed": 995,
+          "green_pixels_neutralized": 2038
+        },
+        "running-left": {
+          "frames": 8,
+          "green_pixels_removed": 981,
+          "green_pixels_neutralized": 2125
+        },
+        "waving": {
+          "frames": 4,
+          "green_pixels_removed": 403,
+          "green_pixels_neutralized": 1287
+        },
+        "jumping": {
+          "frames": 5,
+          "green_pixels_removed": 419,
+          "green_pixels_neutralized": 1285
+        },
+        "failed": {
+          "frames": 8,
+          "green_pixels_removed": 648,
+          "green_pixels_neutralized": 1929
+        },
+        "waiting": {
+          "frames": 6,
+          "green_pixels_removed": 350,
+          "green_pixels_neutralized": 1673
+        },
+        "running": {
+          "frames": 6,
+          "green_pixels_removed": 344,
+          "green_pixels_neutralized": 1715
+        },
+        "review": {
+          "frames": 6,
+          "green_pixels_removed": 356,
+          "green_pixels_neutralized": 1692
+        }
+      }
+    }
+  ],
+  "subagent_visual_qa": {
+    "visual_qa": "pass",
+    "green_residue_ok": "pass",
+    "repair_rows": "none",
+    "notes": "未见明显绿色晕边或绿幕像素，发丝、裙边、幽灵外缘和左右跑步发辫后方边缘干净，角色本体未见明显误删且 idle 仍为简化站姿眨眼。"
+  },
+  "installed_pet_dir": "C:\\Users\\Solo_yi\\.codex\\pets\\tripoka"
+}

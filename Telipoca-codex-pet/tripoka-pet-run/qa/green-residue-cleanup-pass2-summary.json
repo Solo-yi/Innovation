@@ -1,0 +1,52 @@
+{
+  "updated_at": "2026-05-25T15:15:35",
+  "change": "Second pass: removed bright/semitransparent green spill and neutralized dark green-tinted edge pixels to gray.",
+  "backup": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-green-residue-cleanup-pass2",
+  "summary": {
+    "idle": {
+      "frames": 6,
+      "green_pixels_removed": 412,
+      "green_pixels_neutralized": 1922
+    },
+    "running-right": {
+      "frames": 8,
+      "green_pixels_removed": 995,
+      "green_pixels_neutralized": 2038
+    },
+    "running-left": {
+      "frames": 8,
+      "green_pixels_removed": 981,
+      "green_pixels_neutralized": 2125
+    },
+    "waving": {
+      "frames": 4,
+      "green_pixels_removed": 403,
+      "green_pixels_neutralized": 1287
+    },
+    "jumping": {
+      "frames": 5,
+      "green_pixels_removed": 419,
+      "green_pixels_neutralized": 1285
+    },
+    "failed": {
+      "frames": 8,
+      "green_pixels_removed": 648,
+      "green_pixels_neutralized": 1929
+    },
+    "waiting": {
+      "frames": 6,
+      "green_pixels_removed": 350,
+      "green_pixels_neutralized": 1673
+    },
+    "running": {
+      "frames": 6,
+      "green_pixels_removed": 344,
+      "green_pixels_neutralized": 1715
+    },
+    "review": {
+      "frames": 6,
+      "green_pixels_removed": 356,
+      "green_pixels_neutralized": 1692
+    }
+  }
+}

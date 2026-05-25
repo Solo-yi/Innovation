@@ -1,0 +1,44 @@
+{
+  "updated_at": "2026-05-25T15:07:48",
+  "change": "Reset pet frames to the state before any stocking color edits. Simplified idle animation remains because this backup was created after idle simplification and before stocking recolor.",
+  "source_backup": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black",
+  "previous_current_backup": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-reset-to-no-stocking-edit",
+  "summary": {
+    "idle": {
+      "frames_restored": 6,
+      "source": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black\\idle"
+    },
+    "running-right": {
+      "frames_restored": 8,
+      "source": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black\\running-right"
+    },
+    "running-left": {
+      "frames_restored": 8,
+      "source": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black\\running-left"
+    },
+    "waving": {
+      "frames_restored": 4,
+      "source": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black\\waving"
+    },
+    "jumping": {
+      "frames_restored": 5,
+      "source": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black\\jumping"
+    },
+    "failed": {
+      "frames_restored": 8,
+      "source": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black\\failed"
+    },
+    "waiting": {
+      "frames_restored": 6,
+      "source": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black\\waiting"
+    },
+    "running": {
+      "frames_restored": 6,
+      "source": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black\\running"
+    },
+    "review": {
+      "frames_restored": 6,
+      "source": "D:\\CodexProjects\\Pet\\tripoka-pet-run\\qa\\backups\\before-right-stocking-black\\review"
+    }
+  }
+}
