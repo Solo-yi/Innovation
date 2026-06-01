@@ -1,0 +1,6 @@
+{
+  "id": "telipoca-nightlord",
+  "displayName": "Telipoca Nightlord",
+  "description": "Hooded Telipoca nightlord pet using confirmed hover, drag-running, idle, and thinking animations.",
+  "spritesheetPath": "spritesheet.webp"
+}
